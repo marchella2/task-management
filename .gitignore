@@ -1,0 +1,37 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Build output
+bin/
+tmp/
+
+# Go test/coverage artifacts
+*.test
+*.out
+coverage.*
+
+# Native binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Logs
+*.log
+
+# Captured smoke-test runs
+test-results/
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
